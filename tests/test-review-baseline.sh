@@ -33,6 +33,9 @@ check "valid finding" "True" "$(RAW="$(valid abc1234 ",\"findings\":[$FINDING]")
 echo "Test 3: same commit"
 check "prefix match, case-insensitive" "True" "$(RAW="$(valid abc1234)" py "print(b.validate(raw,'ABC1234def0123456789abcdef0123456789abcd')[0]['same_commit'])")"
 check "different commit" "False" "$(RAW="$(valid abc1234)" py "print(b.validate(raw,'abc1235def0123456789abcdef0123456789abcd')[0]['same_commit'])")"
+# A repo in git's SHA-256 object format names commits with 64 hex characters.
+SHA256=0a908f923d3be1e4b9d86159f8a0404d2047e5dc65a18927ce0a8d4da0b60dbe
+check "SHA-256 commit id accepted" "True" "$(RAW="$(valid "$SHA256")" py "d,w=b.validate(raw,'$SHA256'); print(d is not None and d['same_commit'] and w is None)")"
 
 echo "Test 4: malformed inputs"
 bad() { local name="$1" raw="$2"
@@ -41,6 +44,7 @@ bad "not JSON" "{"
 bad "not an object" "[]"
 bad "bad recommendation" '{"sha":"abc1234","sent_at":1,"recommendation":"maybe","apps":{}}'
 bad "bad sha" '{"sha":"xyz","sent_at":1,"recommendation":"accept","apps":{}}'
+bad "sha longer than a SHA-256 id" "$(valid "${SHA256}0")"
 bad "non-integer sent_at" '{"sha":"abc1234","sent_at":"1","recommendation":"accept","apps":{}}'
 bad "bad app decision" '{"sha":"abc1234","sent_at":1,"recommendation":"accept","apps":{"a":"nope"}}'
 bad "finding result PASS" "$(valid abc1234 ",\"findings\":[${FINDING/FAIL/PASS}]")"
