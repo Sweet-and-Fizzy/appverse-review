@@ -38,7 +38,7 @@ DECISION_KIND = {
     "reject": "resubmission",
 }
 
-_SHA = re.compile(r"[0-9a-fA-F]{7,40}")
+_SHA = re.compile(r"[0-9a-fA-F]{7,64}")
 
 
 def stable_id(finding):
@@ -101,7 +101,7 @@ def _problem(doc):
         return "review is not a string, an integer or null"
     sha = doc.get("sha")
     if not isinstance(sha, str) or not _SHA.fullmatch(sha):
-        return "sha is not 7-40 hex characters"
+        return "sha is not 7-64 hex characters"
     if not isinstance(doc.get("sent_at"), int) or isinstance(doc["sent_at"], bool):
         return "sent_at is not an integer"
     if not 0 <= doc["sent_at"] <= MAX_SENT_AT:
