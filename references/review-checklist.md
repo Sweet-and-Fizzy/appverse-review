@@ -18,6 +18,34 @@ portal shows the report as a review page. On that page you check the
 findings, correct them or add your own, write to the contributor, and send
 the decision. The tool suggests. You decide.
 
+## A review in brief
+
+1. **Open your review**, from the email you got when you were assigned or
+   from Manage Appverse Repos. See [Before you start](#before-you-start).
+2. **Decide whether the app belongs in the catalog.** See
+   [Step 1](#step-1-gate-the-app).
+3. **Record the duplicate check for each app**, with your reason. You can't
+   accept an app without it. See [Duplicate check](#duplicate-check).
+4. **Check the findings** against the repo. Change the ones that don't hold
+   and add what the report missed. See [Step 3](#step-3-check-the-findings).
+5. **Edit the Email to Contributor.** The portal adds the greeting and the
+   decision. See [Step 4](#step-4-curate-the-feedback).
+6. **Write the Public Summary.** It is blank until you do, and the page
+   doesn't stop you sending without it.
+7. **Choose a decision for each app**, then click the button named after it,
+   such as **Accept with suggestions**. This saves your work and opens a
+   preview. It does not send anything. See
+   [Step 5](#step-5-decide-and-send).
+8. **Read the preview.** Click **Send to** followed by the contributor's name
+   to send it, or **Back to the review** to keep working.
+9. **If you chose Accept with suggestions, come back and publish.** A new app
+   isn't listed until a reviewer clicks **Publish app and review**. See
+   [Publishing after Accept with suggestions](#publishing-after-accept-with-suggestions).
+
+If the button in step 7 is disabled, the line under it says what is missing.
+The duplicate check is the first item in the app's own list, in the main
+column.
+
 ## What a review is, and what we ask of you
 
 A review is a best-effort look at an app by a volunteer, with help from an
@@ -391,7 +419,8 @@ contributor in one step.
 ### Publishing after Accept with suggestions
 
 The contributor is told the suggestions are optional. They can reply when
-they're ready, or say nothing and the app is listed as it is.
+they're ready, or say nothing and the app is listed as it is. Nothing is
+published automatically, so a reviewer has to come back and do it.
 
 The review page then shows **Publish app and review**, to reviewers only.
 Publish when it makes sense to you, whether that's after the contributor
