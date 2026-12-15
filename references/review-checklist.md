@@ -18,6 +18,34 @@ portal shows the report as a review page. On that page you check the
 findings, correct them or add your own, write to the contributor, and send
 the decision. The tool suggests. You decide.
 
+## A review in brief
+
+1. **Open your review**, from the email you got when you were assigned or
+   from Manage Appverse Repos. See [Before you start](#before-you-start).
+2. **Decide whether the app belongs in the catalog.** See
+   [Step 1](#step-1-gate-the-app).
+3. **Record the duplicate check for each app**, with your reason. You can't
+   accept an app without it. See [Duplicate check](#duplicate-check).
+4. **Check the findings** against the repo. Change the ones that don't hold
+   and add what the report missed. See [Step 3](#step-3-check-the-findings).
+5. **Edit the Email to Contributor.** The portal adds the greeting and the
+   decision. See [Step 4](#step-4-curate-the-feedback).
+6. **Write the Public Summary.** It is blank until you do, and the page
+   doesn't stop you sending without it.
+7. **Choose a decision for each app**, then click the button named after it,
+   such as **Accept with suggestions**. This saves your work and opens a
+   preview. It does not send anything. See
+   [Step 5](#step-5-decide-and-send).
+8. **Read the preview.** Click **Send to** followed by the contributor's name
+   to send it, or **Back to the review** to keep working.
+9. **If you chose Accept with suggestions, come back and publish.** A new app
+   isn't listed until a reviewer clicks **Publish app and review**. See
+   [Publishing after Accept with suggestions](#publishing-after-accept-with-suggestions).
+
+If the button in step 7 is disabled, the line under it says what is missing.
+The duplicate check is the first item in the app's own list, in the main
+column.
+
 ## What a review is, and what we ask of you
 
 A review is a best-effort look at an app by a volunteer, with help from an
@@ -48,20 +76,34 @@ is what makes the review useful.
 
 ## Before you start
 
-Repos awaiting review are on the
+There are two kinds of reviewer. An **Appverse PM** can work on every review
+and decides who reviews each repo. An **assigned reviewer** is anyone a PM
+has picked to review a repo. They can do everything on that repo's review
+page, including sending the decision, but can't open other repos' reviews.
+
+**If you are an assigned reviewer**, you get an email with a link to the
+review when a PM assigns you. Keep that link, since the Manage Appverse Repos
+page is for PMs only. If the link says access denied, the automated report
+may not exist yet, or you may be signed in to a different account. Ask the PM
+who assigned you. Where this page mentions a repo's card, ask a PM to do that
+step.
+
+**If you are an Appverse PM**, repos awaiting review are on the
 [Manage Appverse Repos](https://openondemand.connectci.org/appverse/manage-repos)
-page. Each repo's card shows the contributor, where the repo is in review,
-and who is assigned. **Open review** takes you to the repo's newest review
+page. It also lists live repos with an update waiting, labelled "Published,
+review pending". Each repo's card shows the contributor, where the repo is
+in review, and who is assigned. **Open review** takes you to the repo's newest review
 page. **Run automated check** starts an automated review of the repo's
 latest commit. Once a review exists, **Recheck** runs a new one. It is on
 the review page header, and in the card's **Actions** menu.
 
-A repo has one reviewer across all its rounds. Pick yourself in the
-**Reviewer** menu on the card, or in the Reviewer box on the review page. If
-nobody is assigned, saving the review assigns you.
+A repo has one reviewer across all its rounds. Only a PM can set or change
+it, in the **Reviewer** menu on the card or by typing a name in the Reviewer
+box on the review page. Any active user can be assigned, except the repo's
+owner. If nobody is assigned, a PM who saves the review is assigned to it.
 
 When a repo with no reviewer is submitted, re-submitted or updated by a new
-release, every reviewer gets an email. Once a repo has a reviewer, only that
+release, every PM gets an email. Once a repo has a reviewer, only that
 reviewer does. To stop the emails about unassigned repos, turn off
 "Appverse review emails" on your account's edit page.
 
@@ -108,8 +150,8 @@ If no Software entry matches, decide which case it is:
 - **The software belongs in the catalog.** Create the Software entry with
   the **Add the Software entry** link on the Software row, or the
   [Add Appverse Software form](https://openondemand.connectci.org/node/add/appverse_software).
-  Then click **Re-sync from GitHub** on the repo's card so the app picks up
-  the new entry.
+  Then click **Re-sync from GitHub** on the repo's card, or ask a PM to, so
+  the app picks up the new entry.
 - **It's a typo, or the software exists under another name.** Ask the
   contributor to correct the `software` value.
 - **The software does not belong in the catalog.** Use your judgment. Choose
@@ -156,8 +198,8 @@ refused and the page asks you to compare the apps it now lists.
 
 A suggested Software entry is a guess, and the page says where the tool
 found it. It never gets Confirm: the check is an item in the app's list, and
-"No other app" needs your reason. If the suggestion is wrong, assign the
-right software on the app.
+"No other app" needs your reason. If the suggestion is wrong, a PM can
+assign the right software on the app.
 
 The outcome does not limit your decision. If you accept an app you marked
 as a duplicate, the page warns you but still lets you send.
@@ -361,12 +403,14 @@ What sending does:
 |----------|---------|--------|-------------|
 | Accept | The repo and the app go live | Published with them | Told it is in the catalog |
 | Accept with suggestions | Nothing goes live yet. The repo waits as Ready to publish | Not public until you publish | Told it is accepted and not live yet |
-| Request changes | The repo moves to Needs changes. A live repo comes down | Stays unpublished | Asked to fix the repo on GitHub and re-submit |
-| Reject (Decline) | The app stays out of the catalog. A live one comes down | Never published | Told the repo was not accepted |
+| Request changes | The repo moves to Needs changes. A live repo stays listed, and only the update is sent back | Stays unpublished | Asked to fix the repo on GitHub and re-submit |
+| Reject (Decline) | A new app stays out of the catalog. A live one stays listed, and only the update is declined | Never published | Told the repo was not accepted |
 
 In a repo with several apps and different decisions, each app moves on its
 own. The repo goes live when any app is accepted. A repo that is already
-live stays live after an Accept or an Accept with suggestions.
+live stays live whatever you decide. If a live app should come out of the
+catalog, for example because it is malicious or has a license problem, tell
+the Appverse team on Slack.
 
 Don't publish, unpublish or change the status of an app or repo yourself.
 Sending the decision does that, records the decision and emails the
@@ -375,7 +419,8 @@ contributor in one step.
 ### Publishing after Accept with suggestions
 
 The contributor is told the suggestions are optional. They can reply when
-they're ready, or say nothing and the app is listed as it is.
+they're ready, or say nothing and the app is listed as it is. Nothing is
+published automatically, so a reviewer has to come back and do it.
 
 The review page then shows **Publish app and review**, to reviewers only.
 Publish when it makes sense to you, whether that's after the contributor
@@ -385,7 +430,7 @@ review live, and emails the contributor. It does not run a new review.
 ## After the decision
 
 After you send, the findings, levels and Public Summary are locked. You can
-still change the reviewer and add internal notes.
+still add internal notes, and a PM can change the reviewer.
 
 Contributor replies to the decision email come to your own inbox. Log
 anything decided by email in the internal notes.
