@@ -37,8 +37,10 @@ tool suggests. You decide.
    [Step 5](#step-5-decide-and-send).
 8. **Read the preview.** Click **Send to** followed by the contributor's name
    to send it, or **Back to the review** to keep working.
-9. **If you chose Accept with suggestions, come back and publish.** A new app
-   isn't listed until a reviewer clicks **Publish app and review**. See
+9. **If you chose Accept with suggestions, publish later.** The app is not
+   listed yet, so the contributor can take up your suggestions first. When
+   they're ready, open the review again and click **Publish app and
+   review**. See
    [Publishing after Accept with suggestions](#publishing-after-accept-with-suggestions).
 
 ## What a review is, and what we ask of you
@@ -301,10 +303,16 @@ Sending the decision does all of that.
 
 ### Publishing after Accept with suggestions
 
-The contributor is told the suggestions are optional. The review page then
-shows **Publish app and review**. Publish when it makes sense to you,
-whether that's after the contributor replies or right away. Nothing is
-published automatically, so a reviewer has to come back and do it.
+Accept with suggestions accepts the app without listing it yet. The pause
+is there so the contributor can make some of the suggested changes before
+the app goes public. The email tells them the suggestions are optional.
+
+Their reply comes to your inbox. When they say they are done, or that they
+are happy with the app as it is, open the same review again and click
+**Publish app and review**. That lists the app and makes the review public.
+
+Nothing is published on its own. If the contributor doesn't reply, publish
+when it makes sense to you. You can also publish right away.
 
 ## After the decision
 
