@@ -41,10 +41,6 @@ tool suggests. You decide.
    isn't listed until a reviewer clicks **Publish app and review**. See
    [Publishing after Accept with suggestions](#publishing-after-accept-with-suggestions).
 
-If the button in step 7 is disabled, the line under it says what is missing.
-The duplicate check is the first item in the app's own list, in the main
-column.
-
 ## What a review is, and what we ask of you
 
 A review is a best-effort look at an app by a volunteer, with help from an
@@ -278,8 +274,7 @@ your reason.
 To send:
 
 1. Before an Accept, use **Public view** to check the public page.
-2. Click the send button, which is labelled with your decision. If it is
-   disabled, the list under **Before you can send:** says what is left.
+2. Click the send button, which is labelled with your decision.
 3. Read the preview. It shows what will change in the catalog and the email
    as it will go. Nothing goes out until you click **Send to** followed by
    the contributor's name.
