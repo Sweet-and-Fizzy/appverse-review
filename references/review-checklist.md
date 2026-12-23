@@ -101,7 +101,6 @@ quality.
 |----------|-------|
 | Is it an Open OnDemand app? | Reject. No automated check catches this, so it is your call |
 | Does this app serve software not already in the catalog? | See "Duplicate check" below |
-| Is the repository public? | It can't be included. The report checks this |
 | Does it have an open source license? | It can't be included. The report checks this |
 | Is there a maintainer who will respond to issues? | Note it in the Public Summary. An abandoned repo is a Reject |
 
