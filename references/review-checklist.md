@@ -28,8 +28,8 @@ tool suggests. You decide.
    and add what the report missed. See [Step 3](#step-3-check-the-findings).
 5. **Edit the Email to Contributor.** The portal adds the greeting and the
    decision. See [Step 4](#step-4-curate-the-feedback).
-6. **Write the Public Summary.** It is blank until you do, and the page
-   doesn't stop you sending without it.
+6. **Write the Public Summary.** Say what you checked, what you sampled and
+   what you did not check.
 7. **Choose a decision for each app**, then click the button named after it,
    such as **Accept with suggestions**. This saves your work and opens a
    preview. It does not send anything. See
